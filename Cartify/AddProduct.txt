@@ -1,0 +1,2 @@
+﻿Apple,50,Fruits,99
+Tomato,30,Vegetables,100
